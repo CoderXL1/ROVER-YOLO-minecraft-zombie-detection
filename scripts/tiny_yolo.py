@@ -199,6 +199,7 @@ def predict_bgr(model, image_bgr, conf=.01, iou=.5):
     """Return (class_id, confidence, x1, y1, x2, y2) in source pixel coordinates."""
     height, width = image_bgr.shape[:2]
     image = Image.fromarray(np.ascontiguousarray(image_bgr[..., ::-1]))
+    image.thumbnail((model.size * 2, model.height * 2), Image.Resampling.BILINEAR)
     tensor = image_tensor(image, model.size, model.height).unsqueeze(0)
     boxes = decode(model, model(tensor.to(next(model.parameters()).device)), conf, iou)[0]
     return [(int(cls), float(score), float(x1) * width, float(y1) * height,
