@@ -1,0 +1,12 @@
+{
+  "selected": "grid",
+  "tiny_run": "tiny512",
+  "criterion": "highest validation mAP50, each epoch; tie-break val loss within run",
+  "experiments": {
+    "grid": 0.32157419670563736,
+    "paste": 0.34968324035460485,
+    "paste640": 0.4713574525776584,
+    "tiny": 0.118870466292281,
+    "tiny512": 0.3588221532336726
+  }
+}

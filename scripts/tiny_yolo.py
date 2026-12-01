@@ -265,7 +265,7 @@ def train(args):
     output.mkdir(parents=True, exist_ok=True)
     best = (-1, -float("inf"))
     with (output / "history.csv").open("w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["epoch", "train_loss", "val_loss", "val_map50", "lr"])
         for epoch in range(1, args.epochs + 1):
             model.train()

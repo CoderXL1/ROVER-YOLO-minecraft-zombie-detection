@@ -1,0 +1,359 @@
+{
+  "confidence": 0.3718808591365814,
+  "threshold_source": "validation_best_macro_f1_highest_threshold_on_ties",
+  "inference_score_floor": 0.001,
+  "nms_iou": 0.5,
+  "pr_iou": 0.5,
+  "max_detections_per_class_per_image_for_ap": 100,
+  "ap_protocol": "101-point interpolated, IoU 0.50:0.05:0.95, all object sizes; macro over represented classes",
+  "val": {
+    "images": 21,
+    "macro": {
+      "precision": 0.8529411764705883,
+      "recall": 0.3441558441558441,
+      "f1": 0.43269230769230765,
+      "ap50": 0.3587855847875758,
+      "ap50_95": 0.11144282760715657
+    },
+    "classes": {
+      "zombie": {
+        "ground_truth": 22,
+        "detections": 17,
+        "tp": 12,
+        "fp": 5,
+        "fn": 10,
+        "precision": 0.7058823529411765,
+        "recall": 0.5454545454545454,
+        "f1": 0.6153846153846153,
+        "ap50": 0.5679474071989139,
+        "ap50_95": 0.19307179382817452
+      },
+      "zombie_villager": {
+        "ground_truth": 7,
+        "detections": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25,
+        "ap50": 0.14962376237623762,
+        "ap50_95": 0.02981386138613861
+      }
+    },
+    "confusion_matrix_rows_true_columns_predicted": [
+      [
+        12,
+        0,
+        10
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        5,
+        0,
+        0
+      ]
+    ],
+    "confusion_axis_labels": [
+      "zombie",
+      "zombie_villager",
+      "background"
+    ],
+    "images_by_errors": [
+      {
+        "image": "game04_001710.jpg",
+        "false_positives": 2,
+        "false_negatives": 4
+      },
+      {
+        "image": "game04_000630.jpg",
+        "false_positives": 2,
+        "false_negatives": 2
+      },
+      {
+        "image": "game04_001260.jpg",
+        "false_positives": 0,
+        "false_negatives": 4
+      },
+      {
+        "image": "game04_000810.jpg",
+        "false_positives": 0,
+        "false_negatives": 2
+      },
+      {
+        "image": "game04_001650.jpg",
+        "false_positives": 1,
+        "false_negatives": 1
+      },
+      {
+        "image": "game04_000660.jpg",
+        "false_positives": 0,
+        "false_negatives": 1
+      },
+      {
+        "image": "game04_000755.jpg",
+        "false_positives": 0,
+        "false_negatives": 1
+      },
+      {
+        "image": "game04_000960.jpg",
+        "false_positives": 0,
+        "false_negatives": 1
+      },
+      {
+        "image": "game04_000060.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_000180.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_000300.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_000420.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_000540.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_000780.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_000900.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_001140.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_001380.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_001500.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_001620.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_001740.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game04_001860.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      }
+    ]
+  },
+  "test": {
+    "images": 25,
+    "macro": {
+      "precision": 0.6274509803921569,
+      "recall": 0.39015151515151514,
+      "f1": 0.4791965566714491,
+      "ap50": 0.40332732120464354,
+      "ap50_95": 0.12598746503723146
+    },
+    "classes": {
+      "zombie": {
+        "ground_truth": 24,
+        "detections": 17,
+        "tp": 10,
+        "fp": 7,
+        "fn": 14,
+        "precision": 0.5882352941176471,
+        "recall": 0.4166666666666667,
+        "f1": 0.48780487804878053,
+        "ap50": 0.438182170984874,
+        "ap50_95": 0.10013608943304904
+      },
+      "zombie_villager": {
+        "ground_truth": 11,
+        "detections": 6,
+        "tp": 4,
+        "fp": 2,
+        "fn": 7,
+        "precision": 0.6666666666666666,
+        "recall": 0.36363636363636365,
+        "f1": 0.4705882352941177,
+        "ap50": 0.36847247142441314,
+        "ap50_95": 0.15183884064141387
+      }
+    },
+    "confusion_matrix_rows_true_columns_predicted": [
+      [
+        10,
+        0,
+        14
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        7,
+        2,
+        0
+      ]
+    ],
+    "confusion_axis_labels": [
+      "zombie",
+      "zombie_villager",
+      "background"
+    ],
+    "images_by_errors": [
+      {
+        "image": "game02_000198.jpg",
+        "false_positives": 2,
+        "false_negatives": 4
+      },
+      {
+        "image": "game03_000300.jpg",
+        "false_positives": 2,
+        "false_negatives": 4
+      },
+      {
+        "image": "game02_000153.jpg",
+        "false_positives": 0,
+        "false_negatives": 3
+      },
+      {
+        "image": "game03_000480.jpg",
+        "false_positives": 1,
+        "false_negatives": 2
+      },
+      {
+        "image": "game03_000518.jpg",
+        "false_positives": 0,
+        "false_negatives": 3
+      },
+      {
+        "image": "game03_001020.jpg",
+        "false_positives": 1,
+        "false_negatives": 2
+      },
+      {
+        "image": "game03_000540.jpg",
+        "false_positives": 2,
+        "false_negatives": 0
+      },
+      {
+        "image": "game01_000900.jpg",
+        "false_positives": 1,
+        "false_negatives": 0
+      },
+      {
+        "image": "game02_000540.jpg",
+        "false_positives": 0,
+        "false_negatives": 1
+      },
+      {
+        "image": "game03_000570.jpg",
+        "false_positives": 0,
+        "false_negatives": 1
+      },
+      {
+        "image": "game03_001170.jpg",
+        "false_positives": 0,
+        "false_negatives": 1
+      },
+      {
+        "image": "game01_000300.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game01_001020.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game01_001140.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game01_001260.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game01_001500.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game01_001860.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game02_000060.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game02_000300.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game02_000660.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game03_000060.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game03_000180.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game03_000420.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game03_000600.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      {
+        "image": "game03_001140.jpg",
+        "false_positives": 0,
+        "false_negatives": 0
+      }
+    ]
+  }
+}
