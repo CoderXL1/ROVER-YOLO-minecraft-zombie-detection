@@ -248,7 +248,8 @@ if __name__ == "__main__":
     parser.add_argument("--nms-iou", type=float, default=.5)
     parser.add_argument("--confidence", type=float, help="optional fixed threshold instead of val-selected")
     args = parser.parse_args()
-    from grid_yolo import load_model, predict_bgr
-    report = evaluate(args.data, load_model(str(args.weights)), predict_bgr, args.out,
+    from detector import load_detector
+    model, predict_bgr = load_detector(args.weights)
+    report = evaluate(args.data, model, predict_bgr, args.out,
                       args.score_floor, args.nms_iou, args.confidence)
     print(json.dumps({k: report[k]["macro"] for k in ["val", "test"]}, indent=2))

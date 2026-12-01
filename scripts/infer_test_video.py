@@ -88,7 +88,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     check_held_out(args.source, args.data)
     report = json.loads(args.metrics.read_text())
-    from grid_yolo import load_model, predict_bgr
-    count = render(args.source, args.out, load_model(str(args.weights)), predict_bgr,
+    from detector import load_detector
+    model, predict_bgr = load_detector(args.weights)
+    count = render(args.source, args.out, model, predict_bgr,
                    load_names(args.data), report["confidence"], report["nms_iou"], args.fps, args.width)
     print(f"{count} frames, {count/args.fps:.2f}s")
