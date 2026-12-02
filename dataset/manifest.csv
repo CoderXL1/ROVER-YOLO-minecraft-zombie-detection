@@ -1,4 +1,4 @@
-frame,seconds,source,status,split,zombie,zombie_villager,notes
+﻿frame,seconds,source,status,split,zombie,zombie_villager,notes
 game01_000300,10.0,labeled,keep,test,0,0,近处尸壳、远处苦力怕；无两类目标。
 game01_000900,30.0,labeled,keep,test,1,0,右侧一只清晰的普通僵尸。
 game01_001020,34.0,labeled,keep,test,0,0,只有草地和远景。
