@@ -1,6 +1,6 @@
 # Minecraft 僵尸与僵尸村民检测
 
-## 1　任务和素材
+## 1　任务
 
 从 Minecraft Java 版 PVE 实战录屏中定位僵尸和僵尸村民，输出实例框、类别名与置信度。两类各自包含成年和幼年形态。溺尸、尸壳、僵尸马、其他生物、小地图与字幕都视为背景。
 
@@ -19,7 +19,7 @@
 
 ![四个标注示例](docs/labels.jpg)
 
-## 3　环境与训练
+## 3　训练
 
 在 Apple Silicon Mac 上使用 pyenv 的 Python 3.12.13 和隔离虚拟环境，PyTorch 2.14.0、torchvision 0.29.0。训练和推理都使用 CPU。两种网络都从随机权重训练。
 
@@ -46,7 +46,7 @@ python scripts/export_checkpoint.py reproduce/tiny/best.pt reproduce/tiny-fp16.p
 
 发布的 YOLOv3-tiny 检查点以 FP16 存储，载入后用 FP32 推理；轻量模型按 FP32 保存。固定随机种子为 42。
 
-## 4　验证与独立测试
+## 4　测试
 
 | 模型与增强 | 输入宽度 | 轮数 | 最佳轮 | 验证集 mAP50 |
 | --- | ---: | ---: | ---: | ---: |
@@ -69,7 +69,7 @@ python scripts/export_checkpoint.py reproduce/tiny/best.pt reproduce/tiny-fp16.p
 
 [标准 YOLOv3-tiny 权重](runs/tiny/best.pt) · [轻量网格权重](runs/grid/best.pt) · [YOLOv3-tiny 测试与验证明细](runs/tiny/evaluation/metrics.json) · [轻量网格测试与验证明细](runs/grid/evaluation/metrics.json) · [测试混淆矩阵](runs/grid/evaluation/test/confusion_matrix.png) · [验证 PR 曲线](runs/grid/evaluation/val/pr_curve.png)
 
-## 5　推理与误差分析
+## 5　查看结果
 
 [测试录像输入](videos/game03_015416.mp4) · [轻量模型推理视频](runs/grid/game03_prediction.mp4) · [YOLOv3-tiny 推理视频](runs/tiny/game03_prediction.mp4)
 
