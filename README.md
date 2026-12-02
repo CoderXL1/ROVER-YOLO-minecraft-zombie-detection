@@ -69,7 +69,7 @@ python scripts/export_checkpoint.py reproduce/tiny/best.pt reproduce/tiny-fp16.p
 
 [标准 YOLOv3-tiny 权重](runs/tiny/best.pt) · [轻量网格权重](runs/grid/best.pt) · [YOLOv3-tiny 测试与验证明细](runs/tiny/evaluation/metrics.json) · [轻量网格测试与验证明细](runs/grid/evaluation/metrics.json) · [测试混淆矩阵](runs/grid/evaluation/test/confusion_matrix.png) · [验证 PR 曲线](runs/grid/evaluation/val/pr_curve.png)
 
-## 5　查看结果
+## 5　推理与误差分析
 
 [测试录像输入](videos/game03_015416.mp4) · [轻量模型推理视频](runs/grid/game03_prediction.mp4) · [YOLOv3-tiny 推理视频](runs/tiny/game03_prediction.mp4)
 
