@@ -12,3 +12,4 @@ __pycache__/
 *.key
 candidate_frames/
 compressed/
+videos/recordings/
